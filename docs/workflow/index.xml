@@ -1,13 +1,1 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Workflow :: Kwik5 Doc</title><link>https://kwiksher.github.io/kwik5docs/workflow/index.html</link><description>Marketing Authoring/Developing Deployyin
-TODO Storytelling https://kwiksher.com/doc/design/learning/visualstorytelling/
-TODO Kwiksher messages https://kwiksher.com/doc/design/ https://kwiksher.com/doc/design/overview/ TODO Solar2D with Kwik Workflow overview
-Plan &amp; Design your app and development process
-(To Be Discussed) Like Spec-Driven Development? spec/task/implementation Phase I: Creating App resources
-Photoshop: kwik exporter
-Assets
-audios images particles sprites thumbnails videos www Phase II: Solar2D Simulator
-implementation with kwik editor
-optimization
-shared assets png to jpeg conversion orchestration - bookshelf
-analytics and monetization
-Phase III: Solar2D Simulator - release</description><generator>Hugo</generator><language>ja-jp</language><atom:link href="https://kwiksher.github.io/kwik5docs/workflow/index.xml" rel="self" type="application/rss+xml"/></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Workflow :: Kwik5 Doc</title><link>https://kwiksher.github.io/kwik5docs/workflow/index.html</link><description>Marketing Authoring/Developing Deployyin&#10;TODO Storytelling https://kwiksher.com/doc/design/learning/visualstorytelling/&#10;TODO Kwiksher messages https://kwiksher.com/doc/design/ https://kwiksher.com/doc/design/overview/ TODO Solar2D with Kwik Workflow overview&#10;Plan &amp; Design your app and development process&#10;(To Be Discussed) Like Spec-Driven Development? spec/task/implementation Phase I: Creating App resources</description><generator>Hugo</generator><language>ja-jp</language><atom:link href="https://kwiksher.github.io/kwik5docs/workflow/index.xml" rel="self" type="application/rss+xml"/></channel></rss>
